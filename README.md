@@ -12,14 +12,12 @@ Open data from [47 BH](https://47bh.org/), an independent, non-partisan citizens
 
 | File | What it is |
 |---|---|
-| `report-card-2026.csv` | One row per measure: pillar, sub-pillar, indicator, latest and earlier values and periods, direction (improving, worsening, flat, or baseline_only), the source link, and a plain-language line in English and Hindi. |
-| `report-card-2026.json` | The same data as JSON. |
-
-Both files are copied from 47bh.org every week by a GitHub Action (`.github/workflows/sync.yml`), so they match the website.
+| [report-card-2026.csv](https://47bh.org/data/report-card-2026.csv) | One row per measure: pillar, sub-pillar, indicator, latest and earlier values and periods, direction (improving, worsening, flat, or baseline_only), the source link, and a plain-language line in English and Hindi. |
+| [report-card-2026.json](https://47bh.org/data/report-card-2026.json) | The same data as JSON. |
 
 Today's counts: 58 measures improving, 24 worsening, 5 flat, and 115 with only a baseline so far.
 
-Each measure's `source_url` points to the 47 BH page that cites its original source, mostly official statistics (MoSPI, PIB, Census of India and ministries). The same files are published at [47bh.org/data/report-card-2026.csv](https://47bh.org/data/report-card-2026.csv) and [47bh.org/data/report-card-2026.json](https://47bh.org/data/report-card-2026.json).
+Each measure's `source_url` points to the 47 BH page that cites its original source, mostly official statistics (MoSPI, PIB, Census of India and ministries).
 
 ## More on 47bh.org
 
